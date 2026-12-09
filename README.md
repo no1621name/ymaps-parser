@@ -1,11 +1,5 @@
 # Yandex Maps Parser
 
-## Сид пользователь 
-[Ссылка на приложение](http://georges1621.fvds.ru)
-
-email: `test@example.com`
-password: `password`
-
 ## Локальный запуск
 
 Скопировать содержимое из `.env.example` в `.env`
